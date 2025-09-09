@@ -22,4 +22,4 @@ This script pings 10.0.5.2-10.0.5.50 and saves the results to a text file named 
 
 
 
-#Reflections
+# Reflections
