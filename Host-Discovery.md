@@ -41,6 +41,18 @@ This script also pings all hosts from 10.0.5.2 to 10.0.5.50 recording any succes
 
 nmap -n -vv -sn 10.0.5.2-50 | grep "Nmap scan report for" | awk '{print $5}' >> sweep3.txt
 ```
+### Script Breakdown
+- ```nmap``` This is the Network Mapper command. It is a powerful network discovery and security auditing tool.
+- ```-n``` This makes the command never do DNS resolution. Meaning that nmap will not perform any reverse DNS lookups on the IP addresses, making the scan much faster.
+- ```-vv``` This is used for Very Verbose mode. Which increases the verbosity level to show more detailed output during the scan.
+- ```-sn``` This is used to do a ping scan(also known as a ping sweep). This disables port scanning and only checks if hosts are up using ping-like probes.
+- ```10.0.5.2-50``` This is the range of IP addresses to scan. 
+- ``` | ``` This is a pipe operator. It sends the output of the nmap command to the next command.
+- ```grep "Nmap scan report for"``` This filters the nmap output to only show lines containing "Nmap scan report for", which are the lines that indicate a live host was found.
+- ``` | ``` This is another pipe that sends the filtered output to the next command. 
+- ```awk '{print $5}'``` This uses awk to extract the 5th field from each line. In nmap's "Nmpa scan report for X.X.X.X" output. As the IP address is listed in the 5th field I am using awk to just output that in the end. 
+- ```>> sweep3.txt``` Creates a file named sweep3.txt if it does not already exist and outputs the results there. If sweep3.txt already exists then it will add it to the end of the file.
+
 
 
 # Reflections
