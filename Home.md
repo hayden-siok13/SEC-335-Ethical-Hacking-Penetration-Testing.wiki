@@ -1,1 +1,1 @@
-Welcome to the SEC-335-Ethical-Hacking-Penetration-Testing wiki!
+Welcome to the SEC 335 Ethical Hacking Penetration Testing wiki! This page will function as the main hub for the wiki. This page is organized by overall topic similarity. Which will then be further broken down by specific subtopics under the main one. 
