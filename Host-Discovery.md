@@ -19,7 +19,28 @@ This script pings 10.0.5.2-10.0.5.50 and saves the results to a text file named 
 - ``` >> sweep.txt``` This takes the output IP addresses and puts them in a text file named sweep.txt.
 
 ## FPing
+The next part of the lab was to do the same as we did with ping but to use the fping command this time. The fping script I used was as follows:
+```bash 
+#!/bin/bash
 
+fping -a -q -g 10.0.5.2 10.0.5.50 >> sweep2.txt
+```
+This script also pings all hosts from 10.0.5.2 to 10.0.5.50 recording any successful results to sweep2.txt.
+### Script Breakdown
+- ```fping``` Is a network utility that sends pings to determine if hosts are reachable. It is faster than a standard ping command when checking multiple hosts.
+- ```-a``` Shows only the alive/reachable hosts in the output/results. Hosts that do not respond will not be displayed. Useful when checking for only reachable hosts. 
+- ```-q``` Is used to enable Quiet Mode. This makes the command not show each result per host during the ping process. It makes the command only shows the final results. 
+- ```-g``` This is used to enable Generate Mode. This is the part of the command that lets me specify a range of IP addresses to ping. 
+- ```10.0.5.2 10.0.5.50``` This is the range of IP addresses that I am having fping scan. It will ping from 10.0.5.2,10.0.5.3,10.0.5.4...10.0.5.50 for a total of 49 IP addresses.
+- ```>> sweep2.txt``` This is used to make the command output to a file named "sweep2.txt". Specifically the ```>>``` part of the command means that it will add the output to the end of the file, rather than overwriting it. 
+
+## Nmap
+ For the next part of the lab the goal is the same. To ping 10.0.5.2-50 and record the results to sweep3.txt. For this part of the lab this was to be done using an nmap script. I did this using the following script:
+```bash
+!#/bin/bash
+
+nmap -n -vv -sn 10.0.5.2-50 | grep "Nmap scan report for" | awk '{print $5}' >> sweep3.txt
+```
 
 
 # Reflections
