@@ -11,4 +11,4 @@ DNS Enumeration is important for a multitude of reasons. The positive reasons in
 DNS Enumeration can be strengthened by restricting Zone Transfers, not allowing untrusted hosts to perform it. It is not possible to hide from DNS Enumeration 100%. Which is why regular auditing of the DNS record is important.
 
 ### Scripts
-The link [Here](url) contains some scripts that I have made involving DNS Enumeration.
+The link [Here](https://github.com/hayden-siok13/SEC-335-Ethical-Hacking-Penetration-Testing/tree/main/week3) contains some scripts that I have made involving DNS Enumeration.
