@@ -4,7 +4,7 @@ This page will cover topics from Lab 5.1: Password-Guessing. These topics covere
 ## CEWL
 
 
-## rsmangler
+## RSMANGLER
 
 
-## hydra
+## HYDRA
