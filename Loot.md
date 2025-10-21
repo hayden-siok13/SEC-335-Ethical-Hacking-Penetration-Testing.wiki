@@ -2,12 +2,12 @@
 | :---: | :---: | :---: | :---: |
 | samwise |
 | samwise.gamgee |
-| bilbo |
-| bilbo.baggins |
-| frodo |
-| frodo.baggins |
-| pippin |
-|peregrin.took (wheel user) |
+| bilbo | Rivendell107 |
+| bilbo.baggins | Frodo2013 |
+| frodo | 1Brandywine |
+| frodo.baggins | Strider2020 |
+| pippin | adminPippin |
+|peregrin.took (wheel user) | 28Peregrin |
 | gandalf.grey |
 | boromir |
 | galadriel |
