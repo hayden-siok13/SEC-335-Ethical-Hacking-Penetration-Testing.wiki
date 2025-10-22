@@ -8,6 +8,6 @@
 | frodo.baggins | Strider2020 |  | ssh |
 | pippin | adminPippin |  | httpd |
 |peregrin.took (wheel user) | 28Peregrin |  | ssh |
-| gandalf.grey | gandalfrockyou |  | 
-| boromir | BoRomir2000Z | 
-| galadriel | galadrielarwen111 | 
+| gandalf.grey | gandalfrockyou |  | ssh |
+| boromir | BoRomir2000Z |  | ssh |
+| galadriel | galadrielarwen111 |  | ssh |
