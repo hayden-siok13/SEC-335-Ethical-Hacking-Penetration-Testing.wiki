@@ -24,3 +24,7 @@ ssh user@target_ip "sudo /tmp/shadow"
 ```
 
 ## Shadow File Format
+![](https://www.cyberciti.biz/faqs/uploaded_images/shadow-file-718705.png)
+
+The stores secure user account information. 
+
