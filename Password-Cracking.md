@@ -26,5 +26,8 @@ ssh user@target_ip "sudo /tmp/shadow"
 ## Shadow File Format
 ![](https://www.cyberciti.biz/faqs/uploaded_images/shadow-file-718705.png)
 
-The stores secure user account information. 
-
+The Shadow file stores secure user account information. All fields of the users account information is separated by a colon (:). There is one entry per line for each user listed in the /etc/passwd file. A general Shadow entry looks as the image shows above. The sections of the Shadow entry can be broken down as follows:
+1. **Username**: A valid account name. The accounts that show up in the Shadow file are system accounts. 
+2. **Password**: The encrypted password in hash format. The usual password format is set to $id$salt$hashed. $id is the algorithm prefix used on GNU/Linux. The following are the most common $id:
+- $1$ is MD5
+- $2a$ is 
