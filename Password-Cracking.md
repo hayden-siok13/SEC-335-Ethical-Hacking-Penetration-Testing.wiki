@@ -29,5 +29,18 @@ ssh user@target_ip "sudo /tmp/shadow"
 The Shadow file stores secure user account information. All fields of the users account information is separated by a colon (:). There is one entry per line for each user listed in the /etc/passwd file. A general Shadow entry looks as the image shows above. The sections of the Shadow entry can be broken down as follows:
 1. **Username**: A valid account name. The accounts that show up in the Shadow file are system accounts. 
 2. **Password**: The encrypted password in hash format. The usual password format is set to $id$salt$hashed. $id is the algorithm prefix used on GNU/Linux. The following are the most common $id:
-- $1$ is MD5
-- $2a$ is 
+- "$1$" is MD5
+- "$2a$" is Blowfish
+- "$2y$" is Blowfish
+- "$5$" is SHA-256
+- "$6$" is SHA-512
+- "$y$" is yescrypt 
+3. **Last Password Change**: The date of the last password change. Expressed as the number of days since January 1st, 1970. The value 0 in the last password change field has a special meaning, which is that the user should change their password the next time they log into the system. An empty field means that the password aging feature is disabled. 
+4. **Minimum**: The minimum number of days required between each password change.(The number of days left before the user has to change their password again) An empty field or a password of 0 means that there is no minimum password age. 
+5. **Maximum**: The maximum number of days a password is valid. After that user is forced to change their password again. 
+6. **Warn**: The number of days before password is to expire that user is warned their password must be changed.
+7. **Inactive**: The number of days after password expires that account is disabled.
+8. **Expire**: The date of expiration of the account, expressed as the number of days since Jan 1, 1970. 
+
+## The Use of Unshadow
+
