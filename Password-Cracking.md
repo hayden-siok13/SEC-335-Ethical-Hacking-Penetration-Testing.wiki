@@ -43,4 +43,12 @@ The Shadow file stores secure user account information. All fields of the users 
 8. **Expire**: The date of expiration of the account, expressed as the number of days since Jan 1, 1970. 
 
 ## The Use of Unshadow
+Unshadow is a command that is used to combine the contents of Unix's /etc/passwd and /etc/shadow into a single file, in a consolidated format. This combined output can then be used as an input for password cracking tools. 
+
+```
+# Basic Syntax
+unshadow password-file shadow-file
+# Example Usage
+unshadow /etc/passwd /etc/shadow > combined.txt
+```
 
