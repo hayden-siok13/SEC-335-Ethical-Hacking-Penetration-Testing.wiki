@@ -43,7 +43,7 @@ The Shadow file stores secure user account information. All fields of the users 
 8. **Expire**: The date of expiration of the account, expressed as the number of days since Jan 1, 1970. 
 
 ## The Use of Unshadow
-Unshadow is a command that is used to combine the contents of Unix's /etc/passwd and /etc/shadow into a single file, in a consolidated format. This combined output can then be used as an input for password cracking tools. 
+Unshadow is a command that is used to combine the contents of Unix's /etc/passwd and /etc/shadow into a single file, in a consolidated format. This combined output can then be used as an input for password cracking tools. The primary use of this command comes from security professionals to audit system passwords. After creating the combined file it can then be used with password cracking tools to identify weak passwords. In severe cases it can also be used for password recovery purposes. /etc/shadow isa protected file. This means that unshadow needs to be run with root privileges. Another aspect for consideration with unshadow is security. Unshadow is commonly used by malicious actors for credential dumping. As a result the execution of unshadow is monitored by security systems as a potential indicator of a security breach. If unshadow is being used for penetration testing it would be best to copy /etc/passwd and /etc/shadow off of the target system and running unshadow against the copied files on the host system. The output file from running unshadow will be a series of lines in the traditional passwd file format. The difference is that the encrypted password hash that is normally shown as an 'x' will be replaced with the actual hash from the shadow file. 
 
 ```
 # Basic Syntax
@@ -51,4 +51,6 @@ unshadow password-file shadow-file
 # Example Usage
 unshadow /etc/passwd /etc/shadow > combined.txt
 ```
+
+## Cracking with JohnTheRipper and Hashcat
 
