@@ -53,4 +53,9 @@ unshadow /etc/passwd /etc/shadow > combined.txt
 ```
 
 ## Cracking with JohnTheRipper and Hashcat
+This section will cover the usage of JTR and Hashcat for cracking passwords. 
 
+### JohnTheRipper
+
+
+### Hashcat
