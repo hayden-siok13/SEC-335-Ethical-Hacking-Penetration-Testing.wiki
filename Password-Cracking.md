@@ -53,9 +53,9 @@ unshadow /etc/passwd /etc/shadow > combined.txt
 ```
 
 ## Cracking with JohnTheRipper and Hashcat
-This section will cover the usage of JTR and Hashcat for cracking passwords. 
+This section will cover the usage of JtR and Hashcat for cracking passwords. Before these tools can crack passwords the passwd and shadow files must be put together using unshadow. 
 
 ### JohnTheRipper
-
+John The Ripper is a command-line password cracking utility that supports various attack modes for auditing and recovering passwords from hashes. To run JtR with its default settings on a file containing password hashes the following syntax can be used: ``` john password-file-name ```. JtR has several modes. The first mode is Wordlist Mode (Dictionary Attack), this mode attempts passwords from a provided list with the option for mangling rules. The syntax for this is ``` john --wordlist=path-to-wordlist hash-file ```. Where path-to-wordlist is the path to where the wordlist file is saved, and hash file is the file containing the password hashes to be cracked. With Rules the syntax is ``` john --wordlist=path-to-wordlist --rules hash-file ```. Another mode is Incremental Mode (Brute-force) which is JtR's equivalent of a brute-force attack, systematically trying character combinations based on a pre-defined or custom character set. The syntax for this is ``` john --incremental hash-file ```. A predefined character set can be specified using options such as ``` --incremental:Alpha ```. There is also a Single Crack Mode that generates candidate passwords based on user-specific details found in the password file. The syntax for this is ``` john --single password-file ```. 
 
 ### Hashcat
