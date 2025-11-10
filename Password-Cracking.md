@@ -65,3 +65,6 @@ Hashcat is another command-line password cracking utility. The basic syntax for 
 - ``` -o ```: Specifies the output file for cracked passwords. Ex. ``` -o cracked-passwords.txt ```
 - ``` --remove ```: Deletes the hash from the list/file once it is cracked.
 - ``` --status ```: Displays the current status of the attack. 
+
+# Reflection
+I did not have any major issues with the lab. The only issue I really ran into was not specifying a wordlist for hashcat to use the first time around that I tried to crack passwords with it. This resulted in the command running for over 15 hours with still no results. After running it again using a word list the time it took to crack the passwords was significantly reduced. Other than this one small hiccup I did not run into any other problems with the lab. 
