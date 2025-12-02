@@ -5,12 +5,12 @@ The objective of this lab is to review MySQL as it is a common method of exploit
 
 ## Enabling/Starting MySQL
 To start off this lab we had to make sure that mysqld was enabled and started then we could go through with installing mysql. For us the VMs we were working on already had mysql installed. This meant we only had to enable and start mysqld before we could start working with mysql. 
-- To enable mysqld the following syntax was used: ''' sudo systemctl enable mysqld '''
-- To start mysqld the following syntax was used: ''' sudo systemctl start mysqld '''
+- To enable mysqld the following syntax was used: ``` sudo systemctl enable mysqld ```
+- To start mysqld the following syntax was used: ``` sudo systemctl start mysqld ```
 
 ## Logging In/Setting Password for MySQL
 Once mysqld was enabled and started we moved on to logging in to MySQL as root. Once we were logged in as the root user we changed the login password for root in MySQL. The following steps will show the commands used to login and change the root password.
-- To Login: ''' sudo mysql -u root '''
-- To Change Root Password in MySQL '''sql  SET PASSWORD FOR 'root'@'localhost' = PASSWORD('mypass');
+- To Login: ``` sudo mysql -u root ```
+- To Change Root Password in MySQL ```sql  SET PASSWORD FOR 'root'@'localhost' = PASSWORD('mypass');
 FLUSH PRIVILEGES;
-'''
+```
