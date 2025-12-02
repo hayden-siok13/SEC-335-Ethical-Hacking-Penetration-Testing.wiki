@@ -11,7 +11,8 @@ To start off this lab we had to make sure that mysqld was enabled and started th
 ## Logging In/Setting Password for MySQL
 Once mysqld was enabled and started we moved on to logging in to MySQL as root. Once we were logged in as the root user we changed the login password for root in MySQL. The following steps will show the commands used to login and change the root password.
 - To Login: ``` sudo mysql -u root ```
-- To Change Root Password in MySQL ```sql  
+- To Change Root Password in MySQL:
+```sql  
 SET PASSWORD FOR 'root'@'localhost' = PASSWORD('mypass');
 FLUSH PRIVILEGES;
 ```
