@@ -24,6 +24,7 @@ After finishing up with setting a root password for MySQL we exited the MariaDB 
 - Github Repo Cloning: ```sudo git clone https://github.com/skyblueee/sqli-labs-php7.git ```
 - To Edit db-creds.inc: ``` sudo nano sql-connections/db-cred.inc ```
 <img width="792" height="182" alt="image" src="https://github.com/user-attachments/assets/6dd0745a-fd79-40ae-bade-f1664a3631e4" />
+
 - To Start The Application: ``` sudo php -S 127.0.0.1:8090 -t . ```
 
 
