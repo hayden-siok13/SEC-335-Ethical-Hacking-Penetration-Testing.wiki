@@ -27,5 +27,12 @@ After finishing up with setting a root password for MySQL we exited the MariaDB 
 
 - To Start The Application: ``` sudo php -S 127.0.0.1:8090 -t . ```
 
+Once the Application has been started going to the IP and port specified in the prior command in a web browser should connect to the Application. Before we start doing SQL injections we need to add some error handling and a debug statement for the raw SQL in the Lesson 1 index.php.
+- To Edit index.php For Less-1: ``` sudo nano ~/SEC-335-Ethical-Hacking-Penetration-Testing/week9/sqli-labs-php7/Less-1/index.php ```
+- What to Add in index.php:
+<img width="754" height="614" alt="image" src="https://github.com/user-attachments/assets/c6926d58-1964-45ae-bb5d-0fde8862edcf" />
+
+
+
 
 
