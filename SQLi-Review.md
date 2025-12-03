@@ -16,3 +16,6 @@ Once mysqld was enabled and started we moved on to logging in to MySQL as root. 
 SET PASSWORD FOR 'root'@'localhost' = PASSWORD('mypass');
 FLUSH PRIVILEGES;
 ```
+
+## Setting Up  An Environment For SQL Injections
+After finishing up with setting a root password for MySQL we exited the MariaDB database and returned to the normal kali terminal. The next steps were to set up a website that we could practice running SQL injections against. The first thing we did for this set up process was to make a new directory, I did this using this syntax ``` sudo mkdir -p ~/SEC-335-Ethical-Hacking-Penetration-Testing/week9 ```. Once the directory was created I went into the directory, once in the directory I cloned a github repo containing the needed setup for this lab. 
