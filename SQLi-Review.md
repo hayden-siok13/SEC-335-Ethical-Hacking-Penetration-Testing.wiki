@@ -18,10 +18,13 @@ FLUSH PRIVILEGES;
 ```
 
 ## Setting Up  An Environment For SQL Injections
-After finishing up with setting a root password for MySQL we exited the MariaDB database and returned to the normal kali terminal. The next steps were to set up a website that we could practice running SQL injections against. The first thing we did for this set up process was to make a new directory. Once the directory was created I went into the directory, once in the directory I cloned a github repo containing the needed setup for this lab inside of the newly created directory. Once done cloning I went into the new directory _sqli-labs-php7_. Now in the _sqli-labs-php7_ directory I had to change a file containing database credentials. I changed the set dbpass in this file to match the password set earlier in the lab. 
+After finishing up with setting a root password for MySQL we exited the MariaDB database and returned to the normal kali terminal. The next steps were to set up a website that we could practice running SQL injections against. The first thing we did for this set up process was to make a new directory. Once the directory was created I went into the directory, once in the directory I cloned a github repo containing the needed setup for this lab inside of the newly created directory. Once done cloning I went into the new directory _sqli-labs-php7_. Now in the _sqli-labs-php7_ directory I had to change a file containing database credentials. I changed the set dbpass in this file to match the password set earlier in the lab. Once these steps were completed it was time to start the php webserver that will server as the testing grounds for our SQL injections. 
 
 - To Create New Directory: ``` sudo mkdir -p ~/SEC-335-Ethical-Hacking-Penetration-Testing/week9 ```
 - Github Repo Cloning: ```sudo git clone https://github.com/skyblueee/sqli-labs-php7.git ```
 - To Edit db-creds.inc: ``` sudo nano sql-connections/db-cred.inc ```
 <img width="792" height="182" alt="image" src="https://github.com/user-attachments/assets/6dd0745a-fd79-40ae-bade-f1664a3631e4" />
+- To Start The Application: ``` sudo php -S 127.0.0.1:8090 -t . ```
+
+
 
