@@ -1,5 +1,5 @@
-# Objective
-The objective of this lab is to review MySQL as it is a common method of exploitation. 
+## Objective
+The objective of this lab is to review MySQL as it is a common method of exploitation. Along with testing some simple SQL Injections.
 
 # Lab Procedure
 
@@ -32,6 +32,9 @@ Once the Application has been started going to the IP and port specified in the 
 - What to Add in index.php:
 <img width="754" height="614" alt="image" src="https://github.com/user-attachments/assets/c6926d58-1964-45ae-bb5d-0fde8862edcf" />
 
+## Deliverables
+
+1. Display the Login name and password for arbitrary user:
 
 
 
