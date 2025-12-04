@@ -53,7 +53,7 @@ Once the Application has been started going to the IP and port specified in the 
 
 6. A union that dumps all the usernames and passwords
 <img width="1423" height="352" alt="image" src="https://github.com/user-attachments/assets/70c1679a-57eb-4f13-9a02-b961e7367017" />
-[Url used to get desired results](http://127.0.0.1:8090/Less-1?id=-1’%20UNION%20ALL%20SELECT%20%201,’root@localhost’,%20GROUP_CONCAT(Table_name%20SEPARATOR%20’%20’)FROM%20information_schema.tables–+)
+
 
 
 
