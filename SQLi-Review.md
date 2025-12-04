@@ -54,6 +54,16 @@ Once the Application has been started going to the IP and port specified in the 
 6. A union that dumps all the usernames and passwords
 <img width="1423" height="352" alt="image" src="https://github.com/user-attachments/assets/70c1679a-57eb-4f13-9a02-b961e7367017" />
 
+7. Figure out how to run sqlmap against the vulnerable uri:  http://127.0.0.1:8090/Less-1?id=1
+●    Run this using Medium Difficulty and Intermediate Enumeration.
+●    Figure out how to dump the contents of the users table in the security database.
+●    Provide a screenshot showing the results of dumping the user's table.
+<img width="747" height="158" alt="image" src="https://github.com/user-attachments/assets/0d5db499-2de4-4579-8b06-0e96c255bbdf" />
+
+<img width="265" height="330" alt="image" src="https://github.com/user-attachments/assets/aee1a103-cbed-496f-b280-0d6ce7fcfc83" />
+
+
+
 
 
 
