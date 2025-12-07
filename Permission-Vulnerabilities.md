@@ -1,5 +1,5 @@
 ## Objective
-The objective of this activity is to learn suid programs and permission vulnerabilities.
+The objective of this activity is to learn suid programs and permission vulnerabilities and detection methods. 
 
 # Deliverables
 
