@@ -42,5 +42,7 @@ The command used to add the suid bit to the program is as follows:
 The program was then run using the ./ syntax. 
 
 ### Deliverable 4:
+Hit the internet and find a means to search for suid programs across your kali system. Do so as a normal user as this is a privilege escalation technique you might use. Provide a screenshot showing your command and listing.
+
 
 
