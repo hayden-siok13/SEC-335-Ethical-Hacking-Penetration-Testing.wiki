@@ -25,4 +25,22 @@ For this case that made it:
 - User: ``` rwx ``` = 4+2+1=7
 - Group: ``` r-x ``` = 4+0+1=5
 - Other: ``` r-x ``` = 4+0+1=5
+
 Combining these numbers gives the octal permission of 755. 
+
+### 3. 
+Figure out how to change the ownership of your c program executable such that the file is owned by user: root and group: root. Once you've done that, add the suid bit to the program (this is shown in the screenshot) and execute the program as a normal user. Provide a screenshot.
+
+<img width="579" height="302" alt="image" src="https://github.com/user-attachments/assets/7f1487f4-1869-40ad-ae9e-a74d5fdc15c9" />
+
+To change the user and group for the file effective_user the following syntax was used:
+``` sudo chown root:root effective_user ```
+
+The command used to add the suid bit to the program is as follows:
+``` sudo chmod u+s effective_user ```
+
+The program was then run using the ./ syntax. 
+
+### Deliverable 4:
+
+
