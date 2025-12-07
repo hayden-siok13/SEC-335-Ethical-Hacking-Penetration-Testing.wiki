@@ -20,6 +20,7 @@ The octal permissions of the effective_user program is 755. This was calculated 
 - ``` w ```(write) = 2
 - ``` x ```(execute) = 1
 - ``` - ```(no permission) = 0
+
 For this case that made it:
 - User: ``` rwx ``` = 4+2+1=7
 - Group: ``` r-x ``` = 4+0+1=5
