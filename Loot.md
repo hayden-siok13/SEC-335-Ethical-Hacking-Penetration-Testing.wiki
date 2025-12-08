@@ -1,7 +1,7 @@
 | User | Password | Hash | Service |
 | :---: | :---: | :---: | :---: |
 | samwise | rosierosie |  | httpd |
-| samwise.gamgee | Mallorn |  | ssh|
+| samwise.gamgee | Mallorn79 |  | ssh|
 | bilbo | Rivendell107 |  | httpd |
 | bilbo.baggins | Frodo2013 |  | ssh |
 | frodo | 1Brandywine |  | httpd |
