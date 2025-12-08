@@ -11,3 +11,4 @@
 | gandalf.grey | gandalfrockyou |  | ssh |
 | boromir | BoRomir2000Z |  | ssh |
 | galadriel | galadrielarwen111 |  | ssh |
+| Administrator | Moria2Featon6 |  | ssh |
